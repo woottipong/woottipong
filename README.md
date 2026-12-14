@@ -1,4 +1,4 @@
-# Woottipong Boonma
+# Wynn B.
 
 **Software Engineer · Speech AI & Media Accessibility**
 
